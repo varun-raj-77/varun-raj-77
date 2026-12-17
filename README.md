@@ -10,7 +10,7 @@
 
 ### About me
 
-Hi, I'm Varun. I'm a software engineer based in Cleveland, Ohio. Most of my work is with **React, TypeScript, and Node.js**, but I enjoy working across a product, from how it feels to use to how it behaves when something goes wrong.
+Hi, I'm Varun. I'm a software engineer based in the United States. Most of my work is with **React, TypeScript, and Node.js**, but I enjoy working across a product, from how it feels to use to how it behaves when something goes wrong.
 
 I've worked on production insurance and travel platforms at **GoDB Technologies** and **Dafidy Technologies**, building customer-facing workflows, shared components, and API integrations. I completed my master's in Computer Science at **Cleveland State University**. More recently, I've evaluated AI-generated engineering work at **Mercor** and volunteered with **Develop for Good**.
 
